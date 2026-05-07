@@ -1,0 +1,115 @@
+title,author,genre,year,rating
+The Alchemist,Paulo Coelho,fiction inspiration philosophy,1988,4.5
+Atomic Habits,James Clear,self-help productivity habits,2018,4.8
+Rich Dad Poor Dad,Robert Kiyosaki,finance money business,1997,4.7
+Deep Learning,Ian Goodfellow,ai machine learning,2016,4.6
+Python Crash Course,Eric Matthes,programming python coding,2015,4.7
+Clean Code,Robert Martin,programming software development,2008,4.9
+Think and Grow Rich,Napoleon Hill,motivation success mindset,1937,4.6
+Ikigai,Hector Garcia,self-help lifestyle purpose,2016,4.5
+Zero to One,Peter Thiel,business startup innovation,2014,4.6
+The Lean Startup,Eric Ries,business startup entrepreneurship,2011,4.7
+Sapiens,Yuval Noah Harari,history humanity evolution,2011,4.8
+The Power of Habit,Charles Duhigg,self-help habits psychology,2012,4.6
+Start With Why,Simon Sinek,leadership motivation business,2009,4.5
+The Pragmatic Programmer,Andrew Hunt,programming software career,1999,4.8
+Artificial Intelligence:A Modern Approach,Stuart Russell,ai machine learning,1995,4.7
+Hands-On Machine Learning,Aurelien Geron,ai machine learning python,2017,4.8
+The Psychology of Money,Morgan Housel,finance money mindset,2020,4.9
+Can't Hurt Me,David Goggins,motivation discipline fitness,2018,4.8
+Deep Work,Cal Newport,productivity focus success,2016,4.7
+The 4 Hour Workweek,Timothy Ferriss,productivity lifestyle business,2007,4.4
+Think Like a Monk,Jay Shetty,self-help mindset peace,2020,4.5
+Rework,Jason Fried,business startup productivity,2010,4.5
+Grit,Angela Duckworth,motivation perseverance success,2016,4.6
+Outliers,Malcolm Gladwell,success psychology research,2008,4.6
+Blink,Malcolm Gladwell,psychology decision making,2005,4.4
+Educated,Tara Westover,biography education inspiration,2018,4.8
+Becoming,Michelle Obama,biography leadership inspiration,2018,4.9
+Steve Jobs,Walter Isaacson,biography technology leadership,2011,4.7
+Good to Great,Jim Collins,business leadership management,2001,4.6
+The Innovator's Dilemma,Clayton Christensen,business innovation strategy,1997,4.5
+Drive,Daniel Pink,motivation psychology business,2009,4.5
+The Art of War,Sun Tzu,business strategy leadership,500,4.7
+How to Win Friends,Dale Carnegie,self-help communication success,1936,4.8
+The 7 Habits,Stephen Covey,self-help productivity leadership,1989,4.7
+Freakonomics,Steven Levitt,business economics,2005,4.5
+Thinking Fast and Slow,Daniel Kahneman,psychology business decisions,2011,4.6
+Code Complete,Steve McConnell,programming software development,1993,4.7
+The Mythical Man-Month,Fred Brooks,programming project management,1975,4.6
+Design Patterns,Erich Gamma,programming software design,1994,4.8
+Introduction to Algorithms,Thomas Cormen,programming algorithms,1990,4.7
+Cracking the Coding Interview,Gayle Laakmann,programming interview,2008,4.8
+Automate the Boring Stuff,Al Sweigart,programming python automation,2015,4.7
+Fluent Python,Luciano Ramalho,programming python advanced,2015,4.8
+Machine Learning Yearning,Andrew Ng,ai machine learning,2018,4.7
+Pattern Recognition,Sergios Theodoridis,ai machine learning,2003,4.5
+Computer Vision,Richard Szeliski,ai computer vision,2010,4.6
+Natural Language Processing,Jacob Eisenstein,ai nlp,2018,4.5
+Reinforcement Learning,Richard Sutton,ai rl,1998,4.8
+The Hard Thing,Ben Horowitz,business leadership,2014,4.6
+Measure What Matters,John Doerr,business productivity,2017,4.5
+Hooked,Nir Eyal,product design psychology,2014,4.5
+The Mom Test,Rob Fitzpatrick,business startup,2013,4.6
+Traction,Gabriel Weinberg,business marketing,2014,4.4
+The E-Myth Revisited,Michael Gerber,business entrepreneurship,1985,4.5
+Profit First,Mike Michalowicz,finance business,2014,4.6
+I Will Teach You to Be Rich,Ramit Sethi,finance money,2009,4.6
+The Total Money Makeover,Dave Ramsey,finance money,2003,4.7
+Your Money or Your Life,Vicki Robin,finance lifestyle,1992,4.5
+The Millionaire Next Door,Thomas Stanley,finance wealth,1996,4.6
+The Simple Path to Wealth,JL Collins,finance investing,2016,4.8
+The Little Book of Common Sense Investing,John Bogle,finance investing,2007,4.6
+Unshakeable,Tony Robbins,finance motivation,2017,4.5
+Awaken the Giant Within,Tony Robbins,motivation self-help,1991,4.6
+The Power of Now,Eckhart Tolle,self-help spirituality,1997,4.7
+The Four Agreements,Don Miguel Ruiz,self-help wisdom,1997,4.7
+Daring Greatly,Brene Brown,self-help courage,2012,4.6
+Rising Strong,Brene Brown,self-help resilience,2015,4.5
+The Gifts of Imperfection,Brene Brown,self-help authenticity,2010,4.5
+Leaders Eat Last,Simon Sinek,leadership,2014,4.6
+The Leadership Challenge,James Kouzes,leadership,1987,4.5
+Dare to Lead,Brene Brown,leadership courage,2018,4.7
+The One Minute Manager,Kenneth Blanchard,leadership management,1981,4.4
+Getting Things Done,David Allen,productivity organization,2001,4.6
+Eat That Frog!,Brian Tracy,productivity time management,2001,4.5
+The Productivity Project,Chris Bailey,productivity,2016,4.4
+Indistractable,Nir Eyal,productivity focus,2019,4.5
+Make Time,Jake Knapp,productivity,2018,4.6
+Data Science for Business,Foster Provost,data science,2013,4.6
+Python for Data Analysis,Wes McKinney,data science python,2012,4.7
+Storytelling with Data,Cole Nussbaumer,data science visualization,2015,4.7
+The Data Warehouse Toolkit,Ralph Kimball,data science database,1996,4.5
+Lean Analytics,Alistair Croll,business data,2013,4.5
+Hacking Growth,Sean Ellis,business marketing,2017,4.6
+Crossing the Chasm,Geoffrey Moore,business marketing,1991,4.6
+The Startup Owner's Manual,Steve Blank,business startup,2012,4.6
+The Founder's Dilemmas,Noam Wasserman,business startup,2012,4.5
+Venture Deals,Brad Feld,business finance,2011,4.6
+The Intelligent Investor,Benjamin Graham,finance investing,1949,4.8
+A Random Walk Down Wall Street,Burton Malkiel,finance investing,1973,4.5
+Common Stocks and Uncommon Profits,Philip Fisher,finance investing,1958,4.5
+The Little Book That Still Beats the Market,Joel Greenblatt,finance investing,2005,4.5
+The Millionaire Fastlane,MJ DeMarco,finance wealth,2011,4.6
+Set for Life,Scott Trench,finance wealth,2017,4.5
+Quit Like a Millionaire,Kristy Shen,finance wealth,2019,4.6
+The Automatic Millionaire,David Bach,finance wealth,2003,4.4
+The Wealthy Gardener,John Soforic,finance wealth,2018,4.7
+The Science of Getting Rich,Wallace Wattles,finance manifestation,1910,4.4
+The 10X Rule,Grant Cardone,motivation success,2011,4.5
+The Miracle Morning,Hal Elrod,motivation productivity,2012,4.5
+You Are a Badass,Jen Sincero,motivation self-help,2013,4.6
+Unfck Yourself,Gary John Bishop,motivation self-help,2016,4.5
+The Obstacle Is the Way,Ryan Holiday,motivation stoicism,2014,4.6
+Ego Is the Enemy,Ryan Holiday,motivation philosophy,2016,4.6
+Stillness Is the Key,Ryan Holiday,motivation philosophy,2019,4.5
+The Daily Stoic,Ryan Holiday,motivation philosophy,2016,4.7
+Meditations,Marcus Aurelius,philosophy stoicism,180,4.8
+The 48 Laws of Power,Robert Greene,strategy psychology,1998,4.6
+The 33 Strategies of War,Robert Greene,strategy,2006,4.5
+Mastery,Robert Greene,psychology success,2012,4.6
+The Art of Seduction,Robert Greene,psychology,2001,4.5
+The Charisma Myth,Olivia Fox,psychology communication,2012,4.5
+Influence,Robert Cialdini,psychology persuasion,1984,4.7
+Pre-Suasion,Robert Cialdini,psychology persuasion,2016,4.5
+Yes! 50 Scientifically Proven Ways to Be Persuasive,Robert Cialdini,psychology,2008,4.4
